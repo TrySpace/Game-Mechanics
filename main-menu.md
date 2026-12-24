@@ -1,3 +1,5 @@
+Preferably load in the very first scene and when play presses play the gameplay or cinematic immediately starts, perhaps with an initial camera tween. When continue savegame is available load whatever the developer has determined for it to load, but by default the last paused or suspended savegame state. (suspended would be some passive animations but gameplay is paused)
+
 # Standardized main menu
 Should show by default:
 - Continue (if savefile is present)
