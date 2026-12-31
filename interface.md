@@ -28,3 +28,11 @@ Swipe camera to side profile and show 2d interface stats around it. Blur backgro
 Control surfaces, desks or singular objects etc.
 Prefer to have all interaction from 1st person; knobs levers etc, and avoid finickyness and have broad interaction hotspots for controls when controls are not too close to eachother (also: avoid putting too many small controls next to eachother.)
 If third person make sure the camera can see what you point at, an if necessary bring in camera closer when you are in front of an interactible surface that requires multiple interactions (not a singular button or object etc)
+
+# Tutorial messages
+Option to show tutorial or help messages.
+Only show each message once, and remember what has been shown to player; can be reset with button in settings.
+
+# Log console
+Default accessible with ~, slides down a 50% transparent console with latest logs. Can change log-level, and type commands. /help will list all available commands.
+Some commands are always included in the same gametypes/engines, others are specific for the game. They are groupoed as such; default, engine, game-specific etc.
