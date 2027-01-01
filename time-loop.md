@@ -1,8 +1,8 @@
-# Time-loops with past versions of self
-A timeloop where you encounter your past self
+# Time-loops with Echoes
+A timeloop where you encounter your Echo (a past version of yourself)
 
 ## Time bubbles
-Past versions of you or your actions are contained in a time bubble to preserve the timeline. You can enter a bubble's space as long as you change nothing; changing something causes a time rift that needs to be resolved.
+Your Echoes or your actions are contained in a time bubble to preserve the timeline. You can enter a bubble's space as long as you change nothing; changing something causes a time rift that needs to be resolved.
 
 ### Changing the past
 Resolving a time rift is a re-do event. You make changes, which affect the timeloop, then exit the bubble at the same position to keep the rest of the timeline intact.
