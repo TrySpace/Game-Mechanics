@@ -30,9 +30,9 @@ The main goal is to generate a precalculated simulation where no-one has to pain
 # Generation
 The city might be manually designed by people, or dynamically/AI generated, but instead of assigning thousands, to even millions of NPCs, the designer/AI would assign certain spaces as workplaces and others as homes, and others as public spaces like restaurants, cafes, etc. The simulation generator would then determine a logical, sensible and realistic distribution of jobs, job types and which people would work where. The designated areas would be dynamically generated but can also be manually assigned by the designers and tweaked for finetuning.
 Specific pathing will not be generated, since only large scale pathing is relevant. A path from home to work will be simplified to the connecting road, and is assumed to be accessible.
-When a path becomes inacessible all relevant pathings intersecting with the path will be recalculated, and these calculations will be executed in order of proximity as to not overload the main thread. So it will prioritize the local simulations visible impact first.
+When a path becomes inaccessible all relevant pathings intersecting with the path will be recalculated, and these calculations will be executed in order of proximity as to not overload the main thread. So it will prioritize the local simulations visible impact first.
 ## Interior Spaces
-Homes, apartments and offices would not all be specifically designed, but certain prefabs prototypes are made of which variations can be generated. It will however be pre-generated so nothing is generated on the spot and every interior will always be consistent and pure to the paramenters they are given. Most homes would be generated together with the NPC personality type, background and current job/income level in mind.
+Homes, apartments and offices would not all be specifically designed, but certain prefabs prototypes are made of which variations can be generated. It will however be pre-generated so nothing is generated on the spot and every interior will always be consistent and pure to the parameters they are given. Most homes would be generated together with the NPC personality type, background and current job/income level in mind.
 
 ## Entities
 Several types of tracked entities
@@ -50,12 +50,12 @@ Several types of tracked entities
 
 ## NPCs
 ### Backgrounds
-Background distributions like education, their origin sotry, if they are local or not etc will be generated alongside their personality profiles.
+Background distributions like education, their origin story, if they are local or not etc will be generated alongside their personality profiles.
 ### Personalities
-A set of personality traits pre-determines NPCs general decisions like what they buy, what they eat for lunch or what they do on their breaks. About 90% of NPCs will on a 9 to 5 job and have very similar overall behavior. When they get home or when they wake up are the times their personality will show most.
-The other 10% would be more handcrafted or have more specific jobs like, managers, CEOs, or homeless people or buskers. About 70% would work in offices, the others 20% in smaller buildings doing more specific jobs like food service, DMV or a clinic or yoga-practice to name a few.
+A set of personality traits pre-determines NPCs general decisions like what they buy, what they eat for lunch or what they do on their breaks. About 90% of NPCs will be on a 9 to 5 job and have very similar overall behavior. When they get home or when they wake up are the times their personality will show most.
+The other 10% would be more handcrafted or have more specific jobs like, managers, CEOs, or homeless people or buskers. About 70% would work in offices, the other 20% in smaller buildings doing more specific jobs like food service, DMV or a clinic or yoga-practice to name a few.
 ### Relationships
-NPCs will have a limited set of relationships like family, friends and coleagues, which can be affected by circumstances that the player causes.
+NPCs will have a limited set of relationships like family, friends and colleagues, which can be affected by circumstances that the player causes.
 
 ### Pathing
 Entities will have a set schedule and itinerary for each day, and will determine their path finding. Most path finding is precalculated since many NPCs will share a route and take the shortest route depending on their personality profile and circumstances.
@@ -63,18 +63,15 @@ Entities will have a set schedule and itinerary for each day, and will determine
 ## Transport
 Vehicles will have their ownerships and will be moved around contextually.
 
-## States
-
-## Transport
 Cars will be limited in a city, as not everyone will have a car, and most NPCs will take public transport or walk depending on distance.
-Parking spaces will be assigned to people in the generation phase to reduce dynamic possibility cascades concerning spacing. Most parking spaces will be in carparks, or at the side of roads, and many traffic will be business related like transport/supply and professional services like cabs or police patrol etc.
+Parking spaces will be assigned to people in the generation phase to reduce dynamic possibility cascades concerning spacing. Most parking spaces will be in carparks, or at the side of roads, and much of the traffic will be business related like transport/supply and professional services like cabs or police patrol etc.
 
 
 # Local Simulation
 Rendered simulation is more complex and is derived from the main simulation.
 An NPC coming home might have a conversation with their wife which can depend on what they did that day at work or during their commute etc.
 ## Interference
-Interfering will run a local simulation that will eventually dicate the grand scheme of the main simulation
+Interfering will run a local simulation that will eventually dictate the grand scheme of the main simulation
 
 ## Pathing
 Local pathing will be based on higher-level goals and routes that the simulation has dictated.

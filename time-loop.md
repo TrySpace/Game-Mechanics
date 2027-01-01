@@ -5,26 +5,19 @@ A timeloop where you encounter your past self
 Past versions of you or your actions are contained in an impenetrable bubble to preserve the timeline.
 
 ### Changing the past
-A mechanic allows you to enter a time-bubble and trigger a re-do event. You make changes, which affect the timeloop, then exit the bubble at the same position to keep the rest of the timeline intact.
+Idea, to be settled after playtesting (bubbles are impenetrable by default): a mechanic allows you to enter a time-bubble and trigger a re-do event. You make changes, which affect the timeloop, then exit the bubble at the same position to keep the rest of the timeline intact.
 So version A of you goes from position X to Y, then the next loop version B comes by and interferes with A and makes him go from X to Z. After that the player is forced to re-do and play as A again and make sure he ends at Y instead of Z.
 
 ## Caveats and Paradox Prevention
 
-### Bubble Resolution Paradox
-The primary paradox risk occurs when a time bubble's interference creates a situation where the bubble can never be resolved to reach the original consequence. For example, if version B's interference with version A creates a state where A can no longer reach position Y, the timeline becomes impossible.
+### Unresolvable Bubbles
+The primary paradox risk occurs when version B's interference creates a situation where version A can never reach the original consequence (position Y). For example, B removes a key that A needs to get there.
 
-**Solution**: Implement a "resolution validation" system that checks if the current bubble state can still lead to the required outcome. If resolution becomes impossible, the game can either:
+**Solution**: A "resolution validation" system tracks whether A's required actions are still possible after B's interference, and whether the current bubble state can still lead to the required outcome. If it can't, the game can:
 - Force a re-do with a clear explanation of what made the goal unreachable
-- Provide hints about what actions would restore the path to the required outcome
-- Allow the player to "reset" the bubble to a previous state within the same loop
-
-### State Contradiction
-When version B's interference creates a game state that logically conflicts with version A's required path. For example, if B removes a key that A needs to reach position Y.
-
-**Solution**: Use a "path validation" system that tracks whether version A's required actions are still possible after B's interference. If contradictions are detected, the game can:
 - Highlight the specific obstacle preventing A from reaching the goal
-- Suggest alternative approaches that would restore A's path
-- Force a re-do if the contradiction makes the goal impossible
+- Provide hints or alternative approaches that would restore the path to the required outcome
+- Allow the player to "reset" the bubble to a previous state within the same loop
 - Some required 'canonical' objects like a key cannot be removed
 
 ### Intentional Infinite Loops
@@ -43,5 +36,5 @@ Storing time bubble states can become memory-intensive for bubbles with high act
 **Solution**:
 - Implement state compression for older bubble states
 - Use "checkpoint" systems where only key decision points are preserved
-- Only the latest valid canonical loop is rendered in-game
+- Of a redone loop, only the latest valid (fixed) version is rendered in-game
 
