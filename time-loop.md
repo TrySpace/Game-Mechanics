@@ -2,10 +2,10 @@
 A timeloop where you encounter your past self
 
 ## Time bubbles
-Past versions of you or your actions are contained in an impenetrable bubble to preserve the timeline.
+Past versions of you or your actions are contained in a time bubble to preserve the timeline. You can enter a bubble's space as long as you change nothing; changing something causes a time rift that needs to be resolved.
 
 ### Changing the past
-Idea, to be settled after playtesting (bubbles are impenetrable by default): a mechanic allows you to enter a time-bubble and trigger a re-do event. You make changes, which affect the timeloop, then exit the bubble at the same position to keep the rest of the timeline intact.
+Resolving a time rift is a re-do event. You make changes, which affect the timeloop, then exit the bubble at the same position to keep the rest of the timeline intact.
 So version A of you goes from position X to Y, then the next loop version B comes by and interferes with A and makes him go from X to Z. After that the player is forced to re-do and play as A again and make sure he ends at Y instead of Z.
 
 ## Caveats and Paradox Prevention
